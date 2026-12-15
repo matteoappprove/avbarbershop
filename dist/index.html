@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101012">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="AV Barber">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none';">
+  <title>AV Barber Shop</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="48x48" href="./favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <style>
+    :root{--surface:#fff;--ink:#09090b;--outer:#f4f4f5;--line:#e4e4e7;--focus:#2266b5}
+    @media(prefers-color-scheme:dark){:root{--surface:#101012;--ink:#fff;--outer:#171719;--line:#29292d;--focus:#77aeff}}
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    html,body{overflow:hidden;width:100%;height:100%;margin:0;overscroll-behavior:none;background:var(--surface);color:var(--ink);font:17px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+    #root{position:absolute;inset:0 auto auto 50%;transform:translateX(-50%);height:100vh;height:100dvh;width:100%;display:flex;flex-direction:column;background:var(--surface);isolation:isolate;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+    #root [role=button],#root [role=tab],button{touch-action:manipulation}
+    #root input:focus,#root textarea:focus{outline:none}
+    #root :where(input,textarea,[role=button],[role=tab],button):focus-visible{outline:2px solid var(--focus);outline-offset:-2px;border-radius:10px}
+    #root input,#root textarea{caret-color:var(--ink)}
+    #root ::selection{background:#afbfd94a}
+    #root input[type=date]{-webkit-appearance:none;min-height:44px}
+    #root svg{flex-shrink:0}
+    @media(min-width:730px){html,body{background:var(--outer)}#root{max-width:680px;padding:12px 10px 0;border-inline:1px solid var(--line)}}
+    @media(hover:hover){#root [role=button]:hover,#root button:hover{opacity:.79}}
+    @media(prefers-reduced-motion:reduce){*{animation-duration:0s!important;transition-duration:0s!important}}
+    .opening{margin:auto;display:flex;flex-direction:column;align-items:center;font:700 22px Georgia,serif;gap:12px}
+  </style>
+</head>
+<body>
+  <main id="root"><div class="opening"><img src="./apple-touch-icon.png" alt="" width="90" height="90">AV Barber Shop<noscript>Attiva JavaScript per aprire il gestionale.</noscript></div></main>
+  <script src="./app.js?v=512c3d7d1d886dde" defer></script>
+</body>
+</html>
